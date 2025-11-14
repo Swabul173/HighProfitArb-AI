@@ -1,0 +1,5 @@
+{
+  "name": "Copy of HighProfitArb AI",
+  "description": "A high-profit-focused crypto arbitrage signal app that scans 100+ exchanges in real-time for cross-exchange and triangular arbitrage opportunities, with AI-powered filtering to identify realistic, executable trades.",
+  "requestFramePermissions": []
+}
